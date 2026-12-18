@@ -1,17 +1,17 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "description": "Foreground-window activity tracking and daily activity reports for DeepSeek Harness.",
     "homepage": "https://github.com/zuoyunlai/dsh-daylens",
     "license": "MIT",
     "notes": [
         "DayLens is a DeepSeek Harness (DSH) plugin. This bucket is maintained by the project author; the official ScoopInstaller/Extras bucket declined the manifest while the project is new (popularity criterion).",
         "Register the installed plugin with an existing DSH profile (quit DSH Desktop first): dsh plugin --profile desktop add \"$dir\"",
-        "Alternatively install from npm/DHS plugins: dsh plugin add dsh-daylens@0.2.0"
+        "Alternatively install from npm/DHS plugins: dsh plugin add dsh-daylens@0.2.1"
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zuoyunlai/dsh-daylens/releases/download/v0.2.0/dsh-daylens-0.2.0.zip",
-            "hash": "e2bb3d3b3e3a53161de6186df5083fcd3b5a46c04ed0ce278280edce96eb2687"
+            "url": "https://github.com/zuoyunlai/dsh-daylens/releases/download/v0.2.1/dsh-daylens-0.2.1.zip",
+            "hash": "921f80ff40f9b3ea63a14bb4aed7e207586ea3feda3e486eeff1b9ab08dba2b8"
         }
     },
     "checkver": "github",
